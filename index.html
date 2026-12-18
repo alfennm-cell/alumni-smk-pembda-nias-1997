@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#102b4e">
+<title>Pendataan Alumni SMK Pembda Nias - Angkatan 1997</title>
+<style>
+:root{--navy:#102b4e;--navy2:#1b4774;--gold:#d7ad55;--ink:#203047;--muted:#64748b;--line:#dbe4ee;--bg:#f2f6fa}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Arial,Helvetica,sans-serif}
+header{background:linear-gradient(125deg,#0d2543,#1c4a78);color:#fff;padding:30px 18px 26px;text-align:center;border-bottom:5px solid var(--gold);position:relative;overflow:hidden}
+header:before,header:after{content:"";position:absolute;width:145px;height:145px;border:2px solid #d7ad5540;transform:rotate(45deg);top:-85px}header:before{left:5%}header:after{right:5%}
+.brand{font-size:13px;letter-spacing:2px;color:#e7c879;font-weight:bold;margin-bottom:8px}h1{font-size:clamp(23px,4vw,34px);line-height:1.2;margin:0 auto;max-width:900px}.subtitle{margin:12px 0 0;color:#e5edf7}
+.container{max-width:960px;margin:28px auto;padding:0 16px 40px}.intro,.panel{background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:0 5px 20px #102b4e0b}
+.intro{border-left:5px solid var(--gold);padding:18px 20px;margin-bottom:20px}.intro p{margin:5px 0 0;color:#526276}
+.panel{padding:24px;margin-bottom:20px}.section-title{display:flex;align-items:center;gap:12px;color:var(--navy);font-size:21px;margin:0 0 20px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.num{width:34px;height:34px;border-radius:10px;background:var(--navy);color:#fff;display:grid;place-items:center;font-size:16px;flex:none}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:17px 20px}.field{min-width:0}.full{grid-column:1/-1}label{display:block;font-weight:700;margin-bottom:7px;color:#263b55;font-size:16px}.req{color:#b42318}
+input,select,textarea{width:100%;min-height:50px;border:1.5px solid #cbd6e2;border-radius:9px;padding:12px 14px;font:inherit;color:var(--ink);background:#fff;outline:none}
+input:focus,select:focus,textarea:focus{border-color:#27639a;box-shadow:0 0 0 3px #27639a1f}textarea{min-height:110px;resize:vertical}
+.hint{font-size:13px;color:var(--muted);margin-top:5px}.radio-row{display:flex;gap:12px;flex-wrap:wrap}.radio-option{display:flex;align-items:center;gap:9px;border:1.5px solid var(--line);padding:11px 15px;border-radius:9px;min-height:50px;cursor:pointer}.radio-option input{width:19px;min-height:19px;margin:0;accent-color:var(--navy)}
+.camera-box{background:#f7f9fc;border:1px dashed #aebdcd;border-radius:12px;padding:16px}.camera-stage{background:#101c2b;border-radius:10px;min-height:220px;display:grid;place-items:center;overflow:hidden;color:#d7e1ec;text-align:center}.camera-stage video,.camera-stage img{width:100%;max-height:420px;object-fit:contain;display:block}.camera-stage img{background:#101c2b}
+.placeholder{padding:24px}.placeholder span{font-size:42px;display:block}.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:13px}
+button{border:0;border-radius:9px;min-height:49px;padding:12px 19px;font-size:16px;font-weight:700;cursor:pointer}.primary{background:var(--navy);color:#fff}.primary:hover{background:var(--navy2)}.gold{background:var(--gold);color:#172b43}.secondary{background:#e7eef6;color:#173a60}.danger{background:#fff0ef;color:#a32620}button:disabled{opacity:.45;cursor:not-allowed}
+.notice{background:#fff8e8;border:1px solid #f0d99f;padding:12px 14px;border-radius:9px;color:#684d17;font-size:14px;margin-top:12px}.consent{display:flex;gap:10px;align-items:flex-start;font-size:14px;color:#526276}.consent input{width:19px;min-height:19px;margin-top:3px;flex:none}
+.submit-row{text-align:center}.submit-row button{min-width:min(100%,300px);min-height:56px;font-size:18px}#status{margin-top:13px;font-weight:700;text-align:center;white-space:pre-wrap}.success{color:#167044}.error{color:#b42318}.preview-wrap{display:none}.preview-wrap.show{display:block}
+.postcard{width:100%;max-width:720px;aspect-ratio:1.5;margin:0 auto;border:7px solid var(--navy);border-radius:8px;background:#fff;display:grid;grid-template-columns:37% 63%;overflow:hidden;box-shadow:0 8px 25px #102b4e20}
+.post-photo{background:#e6edf5;display:grid;place-items:center;overflow:hidden}.post-photo img{width:100%;height:100%;object-fit:cover}.no-photo{font-size:14px;color:#62758b;padding:15px;text-align:center}
+.post-content{padding:clamp(12px,3vw,24px);display:flex;flex-direction:column;min-width:0}.kicker{font-size:clamp(8px,1.5vw,12px);letter-spacing:1px;color:#9a762d;font-weight:bold}.post-content h2{font-size:clamp(14px,2.6vw,23px);line-height:1.15;color:var(--navy);margin:5px 0 10px}.post-name{font-size:clamp(13px,2.2vw,20px);font-weight:800;color:#263b55;overflow-wrap:anywhere}.post-details{font-size:clamp(9px,1.5vw,13px);line-height:1.45;margin-top:8px;overflow-wrap:anywhere}.post-quote{font-size:clamp(9px,1.4vw,12px);font-style:italic;margin-top:auto;padding-top:8px;color:#526276;overflow-wrap:anywhere}.post-footer{border-top:1px solid #e3eaf1;margin-top:9px;padding-top:7px;font-size:clamp(8px,1.3vw,11px);font-weight:bold;color:#9a762d}
+footer{text-align:center;padding:20px;color:#6b7b8d;font-size:13px}.hp{position:absolute!important;left:-10000px!important;width:1px!important;height:1px!important;overflow:hidden!important}
+@media(max-width:650px){body{font-size:16px}.container{margin:18px auto}.panel{padding:17px}.grid{grid-template-columns:1fr;gap:14px}.full{grid-column:auto}.section-title{font-size:19px}.postcard{border-width:4px}.post-content{padding:9px}.post-content h2{margin:3px 0 5px}.post-details{margin-top:4px}.post-footer{margin-top:5px;padding-top:4px}}
+@media print{body{background:#fff}.no-print,header,.intro,.panel:not(.preview-wrap),footer{display:none!important}.container{margin:0;padding:0;max-width:none}.preview-wrap{display:block!important}.preview-wrap .section-title,.preview-wrap>p,.preview-actions{display:none!important}.postcard{max-width:none;width:150mm;height:100mm;aspect-ratio:auto;margin:0;border:1mm solid var(--navy);box-shadow:none}}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">YA'AHOWU • IKATAN KENANGAN • KEBERSAMAAN</div>
+  <h1>PENDATAAN ALUMNI SMK PEMBDA NIAS<br>ANGKATAN 1997</h1>
+  <p class="subtitle">Ya'ahowu! Mari mempererat kembali tali persaudaraan alumni.</p>
+</header>
+<main class="container">
+  <div class="intro"><strong>Salam hangat untuk seluruh Alumni SMK Pembda Nias Angkatan 1997.</strong><p>Mohon isi data berikut dengan benar agar kita dapat mempererat silaturahmi. Data yang dikirim akan diteruskan ke Google Sheets panitia dan foto disimpan di Google Drive.</p></div>
+
+  <form id="alumniForm" novalidate>
+    <section class="panel">
+      <h2 class="section-title"><span class="num">1</span> Data Diri Alumni</h2>
+      <div class="grid">
+        <div class="field"><label for="nama">Nama Lengkap <span class="req">*</span></label><input id="nama" name="nama" autocomplete="name" maxlength="100" required placeholder="Masukkan nama lengkap"></div>
+        <div class="field"><label for="panggilan">Nama Panggilan / Nama Sapaan <span class="req">*</span></label><input id="panggilan" name="panggilan" maxlength="60" required placeholder="Nama yang biasa digunakan"></div>
+        <div class="field"><label for="jurusan">Jurusan saat di SMK <span class="req">*</span></label><select id="jurusan" name="jurusan" required><option value="">-- Pilih jurusan --</option><option>Bangunan Gedung</option><option>Mesin</option><option>Listrik</option></select></div>
+        <div class="field"><label>Jenis Kelamin <span class="req">*</span></label><div class="radio-row"><label class="radio-option"><input type="radio" name="gender" value="Laki-laki" required> Laki-laki</label><label class="radio-option"><input type="radio" name="gender" value="Perempuan"> Perempuan</label></div></div>
+        <div class="field"><label for="wa">Nomor WhatsApp Aktif <span class="req">*</span></label><input id="wa" name="wa" type="tel" inputmode="numeric" autocomplete="tel" pattern="[0-9]{9,15}" maxlength="15" required placeholder="Contoh: 081234567890"><div class="hint">Masukkan 9–15 angka tanpa spasi atau tanda +.</div></div>
+        <div class="field"><label for="domisili">Alamat Domisili Saat Ini <span class="req">*</span></label><input id="domisili" name="domisili" maxlength="150" required placeholder="Kota/Kabupaten, Provinsi"></div>
+        <div class="field full"><label for="pekerjaan">Pekerjaan / Profesi Saat Ini <span class="req">*</span></label><input id="pekerjaan" name="pekerjaan" maxlength="100" required placeholder="Contoh: Wiraswasta, ASN, Guru, Pensiunan"></div>
+        <div class="field full"><label for="pesan">Kesan &amp; Pesan untuk Angkatan 1997</label><textarea id="pesan" name="pesan" maxlength="500" placeholder="Tuliskan kenangan, harapan, atau pesan untuk teman-teman alumni..."></textarea><div class="hint">Maksimal 500 karakter.</div></div>
+      </div>
+      <div class="hp"><label for="website">Jangan isi kolom ini</label><input id="website" name="website" tabindex="-1" autocomplete="off"></div>
+    </section>
+
+    <section class="panel">
+      <h2 class="section-title"><span class="num">2</span> Foto Selfie Alumni</h2>
+      <p style="margin-top:-8px;color:#5b6c80">Gunakan kamera depan HP atau kamera laptop. Pastikan wajah terlihat jelas dan pencahayaan cukup.</p>
+      <div class="camera-box">
+        <div class="camera-stage" id="cameraStage"><div class="placeholder" id="cameraPlaceholder"><span>📷</span>Kamera belum dibuka.<br>Tekan tombol <b>Buka Kamera</b> untuk memulai.</div><video id="video" autoplay playsinline muted hidden></video><img id="photoPreview" alt="Preview foto selfie" hidden></div>
+        <canvas id="canvas" hidden></canvas>
+        <div class="actions">
+          <button type="button" class="primary" id="openCamera">Buka Kamera</button>
+          <button type="button" class="gold" id="takePhoto" disabled>Ambil Foto</button>
+          <button type="button" class="secondary" id="retake" disabled>Foto Ulang</button>
+          <button type="button" class="danger" id="closeCamera" disabled>Tutup Kamera</button>
+        </div>
+        <div class="notice">Kamera memerlukan izin browser dan website HTTPS. GitHub Pages sudah mendukung HTTPS. Foto akan dikompres sebelum dikirim ke Google Drive.</div>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2 class="section-title"><span class="num">3</span> Persetujuan Penggunaan Data</h2>
+      <label class="consent"><input type="checkbox" id="consent" required><span>Saya menyatakan data yang saya isi benar dan menyetujui data serta foto saya disimpan oleh panitia untuk keperluan pendataan dan komunikasi internal Alumni SMK Pembda Nias Angkatan 1997.</span></label>
+      <div class="hint">Data kontak dan foto hanya boleh diakses oleh pengelola yang diberi kewenangan. Hindari membagikan tautan folder foto kepada publik.</div>
+    </section>
+    <div class="submit-row no-print"><button class="primary" id="submitBtn" type="submit">Kirim Data Alumni</button><div id="status" role="status" aria-live="polite"></div></div>
+  </form>
+
+  <section class="panel preview-wrap" id="previewSection">
+    <h2 class="section-title"><span class="num">✓</span> Preview Postcard Alumni</h2>
+    <p style="text-align:center;color:#5b6c80">Periksa kembali tampilan kartu. Anda dapat mengunduh postcard PDF.</p>
+    <div class="postcard" id="postcard">
+      <div class="post-photo" id="postPhoto"><div class="no-photo">Foto selfie alumni</div></div>
+      <div class="post-content"><div class="kicker">KENANGAN • PERSAUDARAAN • ANGKATAN 1997</div><h2>ALUMNI SMK PEMBDA NIAS</h2><div class="post-name" id="pNama">Nama Alumni</div><div class="post-details" id="pDetails">Jurusan • Domisili</div><div class="post-quote" id="pPesan">“Sekali menjadi keluarga, selamanya tetap bersaudara.”</div><div class="post-footer">YA'AHOWU! • ANGKATAN 1997</div></div>
+    </div>
+    <div class="actions preview-actions" style="justify-content:center;margin-top:20px"><button type="button" class="gold" id="downloadPdf">Unduh Postcard PDF</button><button type="button" class="secondary" id="printPostcard">Cetak Postcard</button><button type="button" class="secondary" id="editData">Kembali Edit Data</button></div>
+    <div id="pdfStatus" class="hint" style="text-align:center;margin-top:10px"></div>
+  </section>
+</main>
+<footer>SMK Pembda Nias • Alumni Angkatan 1997<br>Dirancang untuk mempererat silaturahmi.</footer>
+
+<!-- Google Apps Script Web App URL diisi setelah deployment. -->
+<script>
+const GOOGLE_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbyXGGFW8kbGd80Z0zrj9hnxxtLxx8joSw2oFHhxPZsqbnbGdD3N7H6FmH_4ucxJGIj1/exec";
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+<script>
+(() => {
+  const $ = id => document.getElementById(id);
+  const form=$('alumniForm'),video=$('video'),photoPreview=$('photoPreview'),canvas=$('canvas');
+  let stream=null,photoData=null,lastPayload=null;
+
+  function setStatus(message,type=''){const el=$('status');el.textContent=message;el.className=type;}
+  function stopCamera(){if(stream){stream.getTracks().forEach(t=>t.stop());stream=null;}video.srcObject=null;video.hidden=true;$('closeCamera').disabled=true;$('takePhoto').disabled=true;}
+  $('openCamera').addEventListener('click',async()=>{
+    if(!navigator.mediaDevices?.getUserMedia){alert('Kamera tidak tersedia. Buka website melalui HTTPS dan gunakan browser terbaru.');return;}
+    try{
+      stopCamera();stream=await navigator.mediaDevices.getUserMedia({video:{facingMode:{ideal:'user'},width:{ideal:1280},height:{ideal:960}},audio:false});
+      video.srcObject=stream;video.hidden=false;photoPreview.hidden=true;$('cameraPlaceholder').hidden=true;$('takePhoto').disabled=false;$('closeCamera').disabled=false;
+    }catch(err){alert('Tidak dapat membuka kamera. Izinkan akses kamera pada browser. ('+err.name+')');}
+  });
+  $('takePhoto').addEventListener('click',()=>{
+    if(!stream||!video.videoWidth)return;
+    const maxW=1000,scale=Math.min(1,maxW/video.videoWidth);canvas.width=Math.round(video.videoWidth*scale);canvas.height=Math.round(video.videoHeight*scale);
+    const ctx=canvas.getContext('2d');ctx.translate(canvas.width,0);ctx.scale(-1,1);ctx.drawImage(video,0,0,canvas.width,canvas.height);
+    photoData=canvas.toDataURL('image/jpeg',.72);photoPreview.src=photoData;photoPreview.hidden=false;video.hidden=true;stopCamera();$('retake').disabled=false;
+  });
+  $('retake').addEventListener('click',()=>{photoData=null;photoPreview.hidden=true;$('retake').disabled=true;$('cameraPlaceholder').hidden=false;$('openCamera').click();});
+  $('closeCamera').addEventListener('click',stopCamera);window.addEventListener('pagehide',stopCamera);
+  $('wa').addEventListener('input',e=>e.target.value=e.target.value.replace(/\D/g,'').slice(0,15));
+
+  function makePayload(){
+    const fd=new FormData(form),data=Object.fromEntries(fd.entries());
+    return {nama:data.nama.trim(),panggilan:data.panggilan.trim(),jurusan:data.jurusan,gender:data.gender,wa:data.wa,domisili:data.domisili.trim(),pekerjaan:data.pekerjaan.trim(),pesan:(data.pesan||'').trim(),photo:photoData,website:data.website||'',consent:$('consent').checked,submittedAt:new Date().toISOString()};
+  }
+  function showPostcard(p){
+    $('pNama').textContent=p.nama;
+    $('pDetails').textContent=[p.panggilan,p.jurusan,p.gender,'WA '+p.wa,p.domisili,p.pekerjaan].join(' • ');
+    $('pPesan').textContent=p.pesan?'“'+p.pesan+'”':'“Sekali menjadi keluarga, selamanya tetap bersaudara.”';
+    $('postPhoto').replaceChildren();const img=document.createElement('img');img.src=p.photo;img.alt='Foto '+p.nama;$('postPhoto').appendChild(img);
+    $('previewSection').classList.add('show');
+  }
+
+  form.addEventListener('submit',e=>{
+    e.preventDefault();setStatus('');
+    if(!form.reportValidity()){setStatus('Mohon lengkapi seluruh kolom wajib dengan benar.','error');return;}
+    if(!photoData){setStatus('Silakan buka kamera dan ambil foto selfie terlebih dahulu.','error');return;}
+    if(!GOOGLE_SCRIPT_URL.startsWith('https://script.google.com/macros/s/')){setStatus('Aplikasi belum terhubung ke Google Sheets. Lengkapi URL Web App pada file index.html sesuai panduan instalasi.','error');return;}
+    const payload=makePayload();
+    if(JSON.stringify(payload).length>850000){setStatus('Ukuran foto terlalu besar. Silakan ambil foto ulang.','error');return;}
+    lastPayload=payload;showPostcard(payload);
+    $('submitBtn').disabled=true;setStatus('Mengirim data dan foto ke Google Sheets/Drive. Mohon tunggu…');
+    const iframe=$('submitFrame');
+    const onMessage=(event)=>{
+      if(event.source!==iframe.contentWindow||event.data?.type!=='ALUMNI_FORM_RESULT')return;
+      window.removeEventListener('message',onMessage);$('submitBtn').disabled=false;
+      if(event.data.ok){setStatus('Terima kasih! Data alumni berhasil disimpan. Ya’ahowu!','success');$('previewSection').scrollIntoView({behavior:'smooth'});}
+      else setStatus('Data belum berhasil disimpan: '+(event.data.message||'Kesalahan server. Silakan coba kembali.'),'error');
+    };
+    window.addEventListener('message',onMessage);
+    const postForm=document.createElement('form');postForm.method='POST';postForm.action=GOOGLE_SCRIPT_URL;postForm.target='submitFrame';postForm.enctype='application/x-www-form-urlencoded';postForm.style.display='none';
+    const input=document.createElement('input');input.name='payload';input.value=JSON.stringify(payload);postForm.appendChild(input);document.body.appendChild(postForm);postForm.submit();postForm.remove();
+    setTimeout(()=>{if($('submitBtn').disabled){$('submitBtn').disabled=false;window.removeEventListener('message',onMessage);setStatus('Belum menerima konfirmasi dari Google. Periksa koneksi dan deployment Apps Script, lalu cek Google Sheets sebelum mengirim ulang agar tidak terjadi data ganda.','error');}},45000);
+  });
+
+  $('printPostcard').addEventListener('click',()=>window.print());
+  $('editData').addEventListener('click',()=>{form.scrollIntoView({behavior:'smooth'});});
+  $('downloadPdf').addEventListener('click',()=>{
+    const status=$('pdfStatus');if(!window.jspdf?.jsPDF){status.textContent='Library PDF belum termuat. Periksa koneksi internet lalu muat ulang halaman.';return;}
+    try{
+      const {jsPDF}=window.jspdf,doc=new jsPDF({orientation:'landscape',unit:'mm',format:[150,100]});
+      const navy=[16,43,78],gold=[190,145,55];doc.setFillColor(255,255,255);doc.rect(0,0,150,100,'F');doc.setDrawColor(...navy);doc.setLineWidth(1.3);doc.rect(2,2,146,96);doc.setFillColor(...navy);doc.rect(3,3,52,94,'F');
+      const img=$('postPhoto').querySelector('img');const iw=img.naturalWidth,ih=img.naturalHeight,bw=52,bh=94,scale=Math.max(bw/iw,bh/ih),sw=bw,sh=bh;
+      doc.addImage(photoData,'JPEG',3,3,sw,sh);
+      doc.setTextColor(...gold);doc.setFont('helvetica','bold');doc.setFontSize(8);doc.text('KENANGAN • PERSAUDARAAN • ANGKATAN 1997',62,15);
+      doc.setTextColor(...navy);doc.setFontSize(18);doc.text('ALUMNI SMK PEMBDA NIAS',62,25);
+      doc.setFontSize(14);const nameLines=doc.splitTextToSize($('pNama').textContent,79);doc.text(nameLines.slice(0,2),62,36);
+      doc.setFont('helvetica','normal');doc.setFontSize(8);const detail=doc.splitTextToSize($('pDetails').textContent,79);let y=46;doc.text(detail.slice(0,4),62,y);
+      doc.setTextColor(75,91,110);doc.setFont('helvetica','italic');doc.setFontSize(9);const quote=doc.splitTextToSize($('pPesan').textContent,79);doc.text(quote.slice(0,4),62,Math.min(75,y+detail.slice(0,4).length*4+7));
+      doc.setDrawColor(225,232,240);doc.line(62,88,140,88);doc.setTextColor(...gold);doc.setFont('helvetica','bold');doc.setFontSize(8);doc.text("YA'AHOWU! • ANGKATAN 1997",62,94);
+      const safe=$('pNama').textContent.replace(/[^a-z0-9_-]+/gi,'_').slice(0,40)||'Alumni';doc.save('Postcard_Alumni_1997_'+safe+'.pdf');status.textContent='Postcard PDF berhasil diunduh.';
+    }catch(err){status.textContent='Gagal membuat PDF: '+err.message;}
+  });
+})();
+</script>
+<iframe id="submitFrame" name="submitFrame" title="Pengiriman data alumni" hidden></iframe>
+</body>
+</html>
